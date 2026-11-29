@@ -59,8 +59,9 @@
         "branch": "master"
     },
     {
-      "repository": "https://github.com/fiftydinar/android_prebuilts_openeuicc-deps.git",
+      "repository": "fiftydinar/android_prebuilts_openeuicc-deps.git",
       "target_path": "prebuilts/openeuicc-deps",
+      "remote": "github",
       "branch": "master"
     }
    

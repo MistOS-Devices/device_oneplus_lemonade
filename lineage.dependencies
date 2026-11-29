@@ -56,7 +56,8 @@
         "repository": "estkme-group/openeuicc",
         "target_path": "packages/apps/OpenEUICC",
         "remote": "github",
-        "branch": "master"
+        "branch": "master",
+        "sync-s": true
     },
     {
       "repository": "fiftydinar/android_prebuilts_openeuicc-deps.git",

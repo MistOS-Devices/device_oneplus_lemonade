@@ -57,5 +57,9 @@
         "target_path": "packages/apps/OpenEUICC",
         "remote": "github",
         "branch": "master"
-    }
+    },
+   {
+      "repository": "https://gitea.angry.im/PeterCxy/android_prebuilts_openeuicc-deps.git",
+      "target_path": "prebuilts/openeuicc-deps"
+   }
 ]

@@ -45,5 +45,17 @@
     "target_path": "hardware/pixelworks/interfaces",
     "remote": "github",
     "branch": "17"
-     }
+     },
+    {
+        "repository": "avalon-stuffs/android_packages_apps_LunarisDolby",
+        "target_path": "packages/apps/LunarisDolby",
+        "remote": "github",
+        "branch": "seventeen"
+    },
+    {
+        "repository": "estkme-group/openeuicc",
+        "target_path": "packages/apps/OpenEUICC",
+        "remote": "github",
+        "branch": "master"
+    }
 ]

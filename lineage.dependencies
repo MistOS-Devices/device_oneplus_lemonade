@@ -22,7 +22,7 @@
     {
         "repository": "spidey-op9/open_oplus_camera_blobs",
         "target_path": "vendor/oplus/camera-blobs",
-        "branch": "17"
+        "branch": "17-apk"
     },
     {
         "repository": "spidey-op9/open_oplus_camera",

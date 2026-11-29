@@ -20,13 +20,13 @@
         "branch": "17"
     },
     {
-        "repository": "spidey-op9/open_oplus_camera",
-        "target_path": "vendor/oplus/camera",
+        "repository": "spidey-op9/open_oplus_camera_blobs",
+        "target_path": "vendor/oplus/camera-blobs",
         "branch": "17"
     },
     {
-        "repository": "spidey-op9/open_oplus_camera_blobs",
-        "target_path": "vendor/oplus/camera-blobs",
+        "repository": "spidey-op9/open_oplus_camera",
+        "target_path": "vendor/oplus/camera",
         "branch": "17"
     },
     {

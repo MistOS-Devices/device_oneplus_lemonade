@@ -88,7 +88,6 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('rpcmem_free')
         .clear_symbol_version('rpcmem_to_fd'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
-        .replace_needed('android.hardware.graphics.common-V1-ndk_platform.so', 'android.hardware.graphics.common-V7-ndk.so')
         .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'odm/lib64/libEIS.so': blob_fixup()
         .replace_needed('libui.so', 'libui-oplus.so'),

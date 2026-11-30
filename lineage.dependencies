@@ -66,13 +66,15 @@
         "branch": "master"
     },
     {
-        "repository": "https://github.com/estkme-group/lpac.git",
+        "repository": "estkme-group/lpac",
         "target_path": "packages/apps/OpenEUICC/libs/lpac-jni/src/main/jni/lpac",
+        "remote": "github",
         "branch": "main"
     },
     {
-        "repository": "https://github.com/DaveGamble/cJSON.git",
+        "repository": "DaveGamble/cJSON",
         "target_path": "packages/apps/OpenEUICC/libs/lpac-jni/src/main/jni/cjson/cjson",
+        "remote": "github",
         "branch": "master"
     }
    

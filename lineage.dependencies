@@ -68,7 +68,7 @@
     {
         "repository": "https://github.com/estkme-group/lpac.git",
         "target_path": "packages/apps/OpenEUICC/libs/lpac-jni/src/main/jni/lpac",
-        "branch": "master"
+        "branch": "main"
     },
     {
         "repository": "https://github.com/DaveGamble/cJSON.git",

@@ -30,21 +30,21 @@
         "branch": "17"
     },
     {
-    "repository": "spidey-op9/android_hardware_oplus",
-    "target_path": "hardware/oplus",
-    "branch": "aox-patch"
+        "repository": "spidey-op9/android_hardware_oplus",
+        "target_path": "hardware/oplus",
+        "branch": "aox-patch"
     },
     {
-    "repository": "avalon-stuffs/proprietary_vendor_sony_dolby",
-    "target_path": "vendor/sony/dolby",
-    "remote": "github",
-    "branch": "16"
+        "repository": "avalon-stuffs/proprietary_vendor_sony_dolby",
+        "target_path": "vendor/sony/dolby",
+        "remote": "github",
+        "branch": "16"
     },
     {
-    "repository": "abhinav2005git/hardware_pixelworks_interfaces",
-    "target_path": "hardware/pixelworks/interfaces",
-    "remote": "github",
-    "branch": "17"
+        "repository": "abhinav2005git/hardware_pixelworks_interfaces",
+        "target_path": "hardware/pixelworks/interfaces",
+        "remote": "github",
+        "branch": "17"
      },
     {
         "repository": "avalon-stuffs/android_packages_apps_LunarisDolby",
@@ -60,10 +60,20 @@
         "sync-s": true
     },
     {
-      "repository": "fiftydinar/android_prebuilts_openeuicc-deps.git",
-      "target_path": "prebuilts/openeuicc-deps",
-      "remote": "github",
-      "branch": "master"
+        "repository": "fiftydinar/android_prebuilts_openeuicc-deps.git",
+        "target_path": "prebuilts/openeuicc-deps",
+        "remote": "github",
+        "branch": "master"
+    },
+    {
+        "repository": "https://github.com/estkme-group/lpac.git",
+        "target_path": "packages/apps/OpenEUICC/libs/lpac-jni/src/main/jni/lpac",
+        "branch": "master"
+    },
+    {
+        "repository": "https://github.com/DaveGamble/cJSON.git",
+        "target_path": "packages/apps/OpenEUICC/libs/lpac-jni/src/main/jni/cjson/cjson",
+        "branch": "master"
     }
    
 ]

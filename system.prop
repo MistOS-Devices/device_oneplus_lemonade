@@ -4,3 +4,13 @@ ro.infinity.soc=Snapdragon 888
 ro.infinity.battery=4500 mAh
 ro.infinity.display=1080 x 2400, 120 Hz
 ro.infinity.camera=48MP+50MP+2MP
+
+#MistOS Flags
+ro.mist.display=1080 x 2400, 120 Hz
+ro.mist.battery=4500mAh
+ro.mist.soc=Snapdragon™ 888 5G
+ro.mist.camera=48MP + 50MP + 2MP
+ro.mist.front=16MP
+ro.mist.platform=SM8350
+ro.mist.screen=6.55' Fluid AMOLED
+ro.mist.device.name=OnePlus 9

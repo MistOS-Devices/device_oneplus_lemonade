@@ -35,10 +35,10 @@
         "branch": "aox-patch"
     },
     {
-        "repository": "avalon-stuffs/proprietary_vendor_sony_dolby",
+        "repository": "spidey-op9/vendor_oneplus_dolby",
         "target_path": "vendor/sony/dolby",
         "remote": "github",
-        "branch": "16"
+        "branch": "17"
     },
     {
         "repository": "abhinav2005git/hardware_pixelworks_interfaces",
